@@ -1,0 +1,2 @@
+# customweaponpack
+custom weapon resourcepack
